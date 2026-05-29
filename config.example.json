@@ -1,0 +1,6 @@
+{
+  "camera": { "source": 0, "width": 1280, "height": 720, "fps": 30 },
+  "grid": { "rows": 8, "cols": 8, "cell_size": 100 },
+  "calibration": { "perspective_correction": true, "auto_detect_grid": true, "sensitivity": 0.7 },
+  "websocket": { "host": "0.0.0.0", "port": 8765, "debug": false }
+}

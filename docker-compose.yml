@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  vision-server:
+    build: .
+    ports:
+      - "8765:8765"
+    volumes:
+      - ./config.json:/app/config.json
+      - ./logs:/app/logs
+    devices:
+      - /dev/video0:/dev/video0
+    environment:
+      - DEBUG=false
+    restart: unless-stopped
